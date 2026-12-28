@@ -10,7 +10,7 @@ themes:
 is_published: true
 ---
 ## Commentary
-The scribes and Pharisees come to Jesus asking why His disciples "transgress the tradition of the elders" not washing their hands when they eat bread (v2). In Jesus response, He tells them that by honoring their own tradition and not keeping the command of the Lord (to honor your father and mother) they have "made the word (logos) of God of no effect (*ekyrosate*)." Ekyrosate means to invalidate the authority of, to render ineffective. A tradition of man, which refused to give honor where God desires honor to be given, had the ability to invalidate the authority of the word of God and render it void of power.
+The scribes and Pharisees come to Jesus asking why His disciples "transgress the tradition of the elders" not washing their hands when they eat bread (v2). In Jesus' response, He tells them that by honoring their own tradition and not keeping the command of the Lord (to honor your father and mother) they have "made the word (logos) of God of no effect (*ekyrosate*)." Ekyrosate means to invalidate the authority of, to render ineffective. A tradition of man, which refused to give honor where God desires honor to be given, had the ability to invalidate the authority of the word of God and render it void of power.
 
 ## Cross Refernce
 Other examples of this:
