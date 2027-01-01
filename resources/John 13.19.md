@@ -12,7 +12,7 @@ is_published: true
 ## Commentary
 “Now I tell you before it comes, that when it does come to pass, you may believe that I am He.”
 
-Jesus has just told His disciples that one of them will turn against Him, and He quoted David to say it: “He who eats bread with Me has lifted up his heel against Me” (==John 13:18==; ==Psalm 41:9==). Judas is still in the room. Jesus has just washed his feet.
+Jesus has just told His disciples that one of them will turn against Him, and He quotes David to make the point: “He who eats bread with Me has lifted up his heel against Me” (==John 13:18==; ==Psalm 41:9==). Judas is still in the room. Jesus has just washed his feet.
 
 In a few hours, Judas will lead soldiers to the garden, and it will look like Jesus was fooled by one of His closest friends. Jesus tells the disciples now so they'll know later that He wasn't. He knew what Judas would do, and He willingly allowed it to happen. Jesus doesn't expect the disciples to understand the situation yet. He's giving them something to remember later. John tells us the same thing about something Jesus said at the temple: after the resurrection, the disciples remembered what He had said, and they believed (==John 2:22==).
 
